@@ -1,0 +1,15 @@
+{
+  "name": "strukta",
+  "owner": { "name": "Strukta IT" },
+  "metadata": {
+    "description": "Claude plugins for Strukta staff."
+  },
+  "plugins": [
+    {
+      "name": "strukta-pulse",
+      "source": "./plugins/strukta-pulse",
+      "description": "Strukta Pulse call-offs, held documents, batch runs and the NetSuite catalogue. Strukta staff only.",
+      "version": "0.2.0"
+    }
+  ]
+}

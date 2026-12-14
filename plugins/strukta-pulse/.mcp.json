@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "strukta-pulse": {
+      "type": "http",
+      "url": "https://strukta-pulse-mcp.uksouth.cloudapp.azure.com/mcp"
+    }
+  }
+}

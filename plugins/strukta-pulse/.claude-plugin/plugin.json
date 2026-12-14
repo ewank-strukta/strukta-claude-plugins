@@ -1,0 +1,10 @@
+{
+  "name": "strukta-pulse",
+  "version": "0.2.0",
+  "description": "Read Strukta Pulse call-offs, held documents, batch runs and the NetSuite catalogue. Strukta staff only: sign in with your Strukta Microsoft account.",
+  "author": {
+    "name": "Strukta IT"
+  },
+  "homepage": "https://github.com/ewank-strukta/strukta-claude-plugins",
+  "license": "LicenseRef-Strukta-Proprietary"
+}
